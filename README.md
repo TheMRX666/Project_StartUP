@@ -16,6 +16,6 @@ images - Папка з картинками
 сss --> style.css - Таблиці стилів
 
 
-js --> grups - Сортування по data-group
+js --> grups.js - Сортування по data-group
 
-js --> app - Бургер меню і  сортування по data-filters
+js --> app.js - Бургер меню і  сортування по data-filters
