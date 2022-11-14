@@ -8,9 +8,14 @@
 
 Файли: 
 index.html - Головиний файл HTML. Вiдкиває сайт.
+
 images - Папка з картинками
+
 сss --> nulstyle.css  - Скидує всі стандартні стилі
+
 сss --> style.css - Таблиці стилів
 
+
 js --> grups - Сортування по data-group
+
 js --> app - Бургер меню і  сортування по data-filters
