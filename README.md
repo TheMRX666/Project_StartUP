@@ -1,6 +1,5 @@
 # Project_StartUP
-Сайт з розкладом
-https://wormhole.app/jveDaM#yQXVlCMwDM5OvNfyn0x1nQ
+Сайт з https://ibb.co/jPkWHCFW
 
 Команда: Яковенко Денис, Мартиненко Руслан, Солох Давiд 
 
